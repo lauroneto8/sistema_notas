@@ -19,3 +19,24 @@ function calcularNota() {
     let aprovado = media >= mediaMinima;
     let recuperacao = media >= 5 && media < 7;
     let reprovado = media < 5;
+
+    let resultadFinal ="";
+
+
+    
+    if(aprovado){
+        resultadoFinal="Aprovado";
+    }else if(recuperacao){
+        resultadoFinal="Recuperação";
+    }else if(reprovado){
+        resultadoFinal="Reprovado";
+    }
+
+
+    document.getElementById("resultado").innerHTML =
+        Aluno: ${nome} <br>
+        Média: ${media.toFixed(2)} <br>
+        Situação: ${resultadoFinal}
+
+}
+
